@@ -20,7 +20,7 @@ export default function Footer() {
             </div>
 
             <DialogModal isOpen={isAttributionDialogOpen} onClose={() => setIsAttributionDialogOpen(false)} title="Image Attribution">
-                <div className="text-white flex flex-row justify-between">
+                <div className="text-white flex flex-row flex-wrap gap-2 justify-center">
                     <div className="flex flex-col gap-2 items-center">
                         <img src="/title_background.jpg" width={250} />
                         <a target="_blank" rel="noopener noreferrer" className="underline" href="https://unsplash.com/@mischievous_penguins">Casey Horner</a>
@@ -28,6 +28,10 @@ export default function Footer() {
                     <div className="flex flex-col gap-2 items-center">
                         <img src="/about_background.jpg" width={267} />
                         <a target="_blank" rel="noopener noreferrer" className="underline" href="https://unsplash.com/@sgoodgame">Sam Goodgame</a>
+                    </div>
+                    <div className="flex flex-col gap-2 items-center">
+                        <img src="/projects_background.jpg" width={250} />
+                        <a target="_blank" rel="noopener noreferrer" className="underline" href="https://unsplash.com/@lucamicheli">Luca Micheli</a>
                     </div>
                 </div>
             </DialogModal>
